@@ -1,0 +1,6 @@
+NeurVison
+
+cd Ai_Models
+ 
+1)python -m venv venv
+2)venv\Scripts\activate

@@ -22,7 +22,7 @@ const testSession = async () => {
         // Create a test session
         const session = await Session.create({
             user: user._id,
-            condition: "difficult_task",
+            condition: "easy_task",
             dataSource: "synthetic",
         });
 
@@ -32,11 +32,12 @@ const testSession = async () => {
 
         //const features = generateFeatures(session.condition);
         const features = {
-            heart_rate: 150,
-            rmssd: 65,
-            sdnn: 52,
-            blink_rate: 34,
-            eye_closure_pct: 3,
+            heart_rate: 72,
+
+            rmssd: 25,
+            sdnn: 45,
+            blink_rate: 25,
+            eye_closure_pct: 6,
             head_movement: 1.3,
             rppg_hr: 73,
         };
