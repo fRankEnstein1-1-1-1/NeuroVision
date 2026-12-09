@@ -1,0 +1,21 @@
+{
+  "project": "NeuroVision",
+  "participant_id": "P001",
+  "condition": "rest",
+  "session_id": "S001",
+  "recording_id": "20261209_114146",
+  "video_file": "webcam_20261209_114146.mp4",
+  "frame_timestamps_file": "frame_timestamps_20261209_114146.csv",
+  "camera_index": 0,
+  "width": 640,
+  "height": 480,
+  "target_fps": 30.0,
+  "frames_written": 400,
+  "requested_duration_seconds": 300,
+  "actual_wall_duration_seconds": 17.7442,
+  "started_at_utc": "2026-12-09T06:11:48.674641+00:00",
+  "ended_at_utc": "2026-12-09T06:12:06.855346+00:00",
+  "stopped_by_user": true,
+  "feature_extraction_performed": false,
+  "notes": "Video is written at the configured nominal FPS. frame_timestamps.csv stores observed capture elapsed times for diagnostics. Inspect frame rate and timing before treating motion velocities as ground truth."
+}

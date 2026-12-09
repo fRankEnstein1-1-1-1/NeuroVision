@@ -4,3 +4,4 @@ cd Ai_Models
  
 1)python -m venv venv
 2)venv\Scripts\activate
+3) python Dataset_Collection/record_webcam.py
